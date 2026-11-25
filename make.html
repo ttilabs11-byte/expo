@@ -101,7 +101,7 @@ tr.hid td:not(.a){opacity:.45}
   let rows = [];
   const enc = v => encodeURIComponent(v).replace(/%20/g, "+");
   const link = r => base + "#n=" + enc(r.n) + (r.c ? "&c=" + enc(r.c) : "") + (r.d ? "&d=" + enc(r.d) : "") + (r.id ? "&i=" + r.id : "");
-  const msg = r => "Dear " + r.n + ",\n\nThe Tti Sustainability Center cordially invites you to visit us at Green Pakistan Expo 2026, Hall 2, Expo Centre Lahore, 26 to 28 November, 10:00 AM to 6:00 PM.\n\nPersonal invitation and RSVP for " + [r.n, r.d, r.c].filter(Boolean).join(", ") + ":\n" + r.url + "\n\nBecause every claim now needs proof.";
+  const msg = r => "Dear " + r.n + ",\n\nThe Tti Sustainability Center cordially invites you to visit us at Green Pakistan Expo 2026, Hall 2, Booths 132, 133 & 138, Expo Centre Lahore, 26 to 28 November, 10:00 AM to 6:00 PM.\n\nPersonal invitation and RSVP for " + [r.n, r.d, r.c].filter(Boolean).join(", ") + ":\n" + r.url + "\n\nBecause every claim now needs proof.";
 
   // ---- the invited list and guest wall live in Supabase (tti-amplify project, expo_* functions, passcode-checked) ----
   const SB = "https://fuhnyjmbjzjflxylxakw.supabase.co", SBK = "sb_publishable_X6ElDgI9IkOuELXgmDGKFw_v-J35WNq";

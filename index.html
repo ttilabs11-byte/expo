@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>You're invited · Tti Sustainability Center at Green Pakistan Expo 2026</title>
-<meta name="description" content="Visit the Tti Sustainability Center at Green Pakistan Expo 2026, Hall 2, Expo Centre Lahore, 26 to 28 November. PPWR packaging compliance, ESG reporting, GHG and environmental testing.">
+<meta name="description" content="Visit the Tti Sustainability Center at Green Pakistan Expo 2026, Hall 2, Booths 132, 133 &amp; 138, Expo Centre Lahore, 26 to 28 November. PPWR packaging compliance, ESG reporting, GHG and environmental testing.">
 <meta name="theme-color" content="#F4F8FD">
 <meta property="og:type" content="website">
 <meta property="og:title" content="You're invited: Tti Sustainability Center at Green Pakistan Expo 2026">
-<meta property="og:description" content="26 to 28 November 2026 · Hall 2, Expo Centre Lahore · 10:00 AM to 6:00 PM. PPWR, ESG reporting and GHG, in person.">
+<meta property="og:description" content="26 to 28 November 2026 · Hall 2, Booths 132, 133 &amp; 138, Expo Centre Lahore · 10:00 AM to 6:00 PM. PPWR, ESG reporting and GHG, in person.">
 <meta property="og:image" content="https://ttilabs11-byte.github.io/expo/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -111,6 +111,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .facts small{display:block;font-size:10px;font-weight:700;letter-spacing:.18em;color:var(--blu)}
 .facts b{display:block;margin-top:5px;font-family:var(--display);font-weight:800;font-size:clamp(14px,4vw,16.5px);white-space:nowrap;letter-spacing:-.015em;color:var(--nv);line-height:1.15}
 .facts span{display:block;margin-top:2px;font-size:12px;color:var(--mute)}
+.facts .booths{grid-column:1/-1;display:flex;justify-content:center;align-items:baseline;gap:10px;padding:11px 6px 13px;border-top:1px solid var(--rule)}
+.facts .booths::before{display:none}
+.facts .booths b{margin-top:0}
 /* dual clock: Lahore time on an analog dial with a digital window, the time left in tiles */
 .clock{margin-top:14px;width:100%;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:14px;background:var(--card);border-radius:24px;box-shadow:var(--shadow);padding:16px 14px 14px;opacity:0;animation:rise .9s ease 1.6s forwards}
 .dialw{text-align:center}
@@ -442,6 +445,7 @@ footer .fine{margin-top:16px;font-size:11px;color:#7D8BA1}
     <div role="listitem"><small>DATES</small><b>26 to 28 Nov</b><span>Thu to Sat, 2026</span></div>
     <div role="listitem"><small>HOURS</small><b>10 AM to 6 PM</b><span>Every day</span></div>
     <div role="listitem"><small>VENUE</small><b>Hall 2</b><span>Expo Centre Lahore</span></div>
+    <div role="listitem" class="booths"><small>BOOTHS</small><b>132, 133 &amp; 138</b></div>
   </div>
   <div class="clock" id="clock">
     <div class="dialw">
@@ -561,7 +565,7 @@ footer .fine{margin-top:16px;font-size:11px;color:#7D8BA1}
     </details>
 
     <details id="where">
-      <summary><span class="ic"><svg><use href="#d-pin"/></svg></span><span class="t"><b>Where</b><span>Hall 2, Expo Centre Lahore</span></span><span class="chev"><svg><use href="#i-chev"/></svg></span></summary>
+      <summary><span class="ic"><svg><use href="#d-pin"/></svg></span><span class="t"><b>Where</b><span>Hall 2, Booths 132, 133 &amp; 138, Expo Centre Lahore</span></span><span class="chev"><svg><use href="#i-chev"/></svg></span></summary>
       <div class="body">
         <div class="map" id="map"></div>
         <div class="addr"><div class="h"><span>HALL</span><b>2</b></div><p><strong>International Expo Centre Lahore</strong>1-A Abdul Haque Road, Trade Centre Commercial Area Phase 2, Johar Town, Lahore</p></div>
@@ -812,7 +816,7 @@ footer .fine{margin-top:16px;font-size:11px;color:#7D8BA1}
 
   // ---- calendar ----
   const details = "Visit the Tti Sustainability Center at Green Pakistan Expo 2026: PPWR packaging compliance, ESG reporting with OneClickESG, GHG and environmental testing. Host: Naeem A. Butt, +92 301 114 9706.";
-  const loc = "Hall 2, International Expo Centre Lahore, 1-A Abdul Haque Rd, Johar Town, Lahore";
+  const loc = "Hall 2, Booths 132, 133 & 138, International Expo Centre Lahore, 1-A Abdul Haque Rd, Johar Town, Lahore";
   const chosenDay = () => { const c = $$("#c-day .chip[aria-pressed=true]").map(b => b.dataset.v).find(v => DAYNAMES.includes(v)); return c ? DAYS[DAYNAMES.indexOf(c)] : null; };
   function gcalUrl() {
     const d = chosenDay(), a = (d || "2026-11-26").replace(/-/g, ""), b = (d || "2026-11-28").replace(/-/g, "");
@@ -854,7 +858,7 @@ footer .fine{margin-top:16px;font-size:11px;color:#7D8BA1}
   function message(yes) {
     const days = $$("#c-day .chip[aria-pressed=true]").map(b => b.dataset.v), topics = $$("#c-topic .chip[aria-pressed=true]").map(b => b.dataset.v);
     if (!yes) return GREET + " this is " + who() + ". Thank you for the invitation to the Tti Sustainability Center at Green Pakistan Expo 2026. Unfortunately I can't attend this time, but please keep me in touch.";
-    return GREET + " this is " + who() + ". Thank you for the invitation. I accept and will visit the Tti Sustainability Center at Green Pakistan Expo 2026, Hall 2, Expo Centre Lahore" +
+    return GREET + " this is " + who() + ". Thank you for the invitation. I accept and will visit the Tti Sustainability Center at Green Pakistan Expo 2026, Hall 2, Booths 132, 133 & 138, Expo Centre Lahore" +
       (days.length ? ", on " + list(days) : "") + "." + (topics.length ? " I'd like to discuss " + list(topics) + "." : "");
   }
   const waUrl = t => "https://wa.me/" + WA + "?text=" + encodeURIComponent(t);
@@ -862,7 +866,7 @@ footer .fine{margin-top:16px;font-size:11px;color:#7D8BA1}
     $("#rsvp").classList.add("answered"); $("#done").classList.toggle("no", !st.yes);
     $("#done-st").textContent = st.yes ? "Accepted" : "Declined";
     $("#done-h").textContent = st.yes ? "We look forward to welcoming you." : "Thank you for letting us know.";
-    $("#done-p").textContent = st.yes ? (st.days.length ? "See you on " + list(st.days) + ", Hall 2. " : "See you in Hall 2. ") + (st.wall ? "You're on the guest wall. " : "") + "If WhatsApp didn't open, tap below to send your reply." : "We'll keep you in touch. You can still change your mind before 26 November.";
+    $("#done-p").textContent = st.yes ? (st.days.length ? "See you on " + list(st.days) + ", Hall 2, Booths 132, 133 & 138. " : "See you in Hall 2, Booths 132, 133 & 138. ") + (st.wall ? "You're on the guest wall. " : "") + "If WhatsApp didn't open, tap below to send your reply." : "We'll keep you in touch. You can still change your mind before 26 November.";
     dockUpd();
   }
   function reply(yes) {
@@ -975,7 +979,7 @@ footer .fine{margin-top:16px;font-size:11px;color:#7D8BA1}
 
   // ---- copy address ----
   $("#copy-addr").addEventListener("click", async () => {
-    const t = "Hall 2, International Expo Centre Lahore, 1-A Abdul Haque Rd, Trade Centre Commercial Area Phase 2, Johar Town, Lahore";
+    const t = "Hall 2, Booths 132, 133 & 138, International Expo Centre Lahore, 1-A Abdul Haque Rd, Trade Centre Commercial Area Phase 2, Johar Town, Lahore";
     try { await navigator.clipboard.writeText(t); toast("Address copied"); } catch (e) { prompt("Copy the address:", t); }
   });
 
